@@ -1,0 +1,14 @@
+{
+  "name": "magpie-privyx",
+  "version": "0.1.0",
+  "description": "Local sensitive data detection for Magpie using Privyx",
+  "license": "MIT",
+  "os": ["linux", "darwin"],
+  "files": ["bin/", "serve.py", "requirements.txt", "examples/privyx.yaml"],
+  "magpie": {
+    "name": "Privyx",
+    "privacyModels": {
+      "command": "./bin/magpie-privyx"
+    }
+  }
+}

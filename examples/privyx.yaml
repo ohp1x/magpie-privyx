@@ -1,0 +1,5 @@
+detectors:
+  regex:
+    terms:
+      PERSON: [Amelia Finch]
+      ADDRESS: [14 Willow Lane]
